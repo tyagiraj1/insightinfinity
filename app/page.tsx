@@ -135,10 +135,7 @@ export default function Home() {
       <section id="home" className="max-w-6xl mx-auto px-6 pt-32 pb-24 grid md:grid-cols-2 gap-12 items-center min-h-screen">
         <div>
           {/* Open to work badge */}
-          <div className="inline-flex items-center gap-2 bg-[#6c63ff]/10 border border-[#6c63ff]/30 rounded-full px-4 py-1.5 text-sm text-[#6c63ff] mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#00d4aa] animate-pulse inline-block" />
-            Open to Opportunities
-          </div>
+          
 
           <h1 className="text-5xl font-extrabold leading-tight mb-3">
             Hi, I'm{" "}
