@@ -319,7 +319,7 @@ export default function Home() {
         <p className="text-xs font-bold tracking-widest text-[#6c63ff] uppercase mb-2">Let's Talk</p>
         <h2 className="text-3xl font-bold mb-2">Contact & Resume</h2>
         <p className="text-[#9fa8c7] mb-10">Open for full-time roles, consulting, and collaborations.</p>
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="max-w-lg">
           <div className="flex flex-col gap-4">
             {[
               { icon: "✉", label: "Email", val: "tyagiraj67@gmail.com", href: "mailto:tyagiraj67@gmail.com" },
@@ -342,30 +342,6 @@ export default function Home() {
             <a href="/resume.pdf" download className="bg-gradient-to-r from-[#6c63ff] to-[#00d4aa] text-white font-bold py-3 rounded-xl text-center hover:opacity-85 transition-opacity mt-2">
               ↓ Download Resume (PDF)
             </a>
-          </div>
-
-          {/* Contact form */}
-          <div className="card p-6 flex flex-col gap-4">
-            {[
-              { label: "Your Name", type: "text", placeholder: "Recruiter Name" },
-              { label: "Email", type: "email", placeholder: "recruiter@company.com" },
-            ].map((f) => (
-              <div key={f.label}>
-                <label className="text-xs font-semibold text-[#9fa8c7] block mb-1.5">{f.label}</label>
-                <input type={f.type} placeholder={f.placeholder}
-                  className="w-full bg-[#22263a] border border-[#6c63ff]/18 rounded-lg px-4 py-2.5 text-sm text-[#e8eaf6] outline-none focus:border-[#6c63ff] transition-colors placeholder:text-[#5c6690]"
-                />
-              </div>
-            ))}
-            <div>
-              <label className="text-xs font-semibold text-[#9fa8c7] block mb-1.5">Message</label>
-              <textarea placeholder="I'd like to discuss an opportunity..." rows={4}
-                className="w-full bg-[#22263a] border border-[#6c63ff]/18 rounded-lg px-4 py-2.5 text-sm text-[#e8eaf6] outline-none focus:border-[#6c63ff] transition-colors resize-none placeholder:text-[#5c6690]"
-              />
-            </div>
-            <button className="bg-gradient-to-r from-[#6c63ff] to-[#8b5cf6] text-white font-bold py-3 rounded-xl hover:opacity-85 transition-all hover:-translate-y-0.5">
-              Send Message →
-            </button>
           </div>
         </div>
       </section>
