@@ -319,7 +319,7 @@ export default function Home() {
         <p className="text-xs font-bold tracking-widest text-[#6c63ff] uppercase mb-2">Let's Talk</p>
         <h2 className="text-3xl font-bold mb-2">Contact & Resume</h2>
         <p className="text-[#9fa8c7] mb-10">Open for full-time roles, consulting, and collaborations.</p>
-        <div className="max-w-lg">
+        <div className="grid md:grid-cols-2 gap-8">
           <div className="flex flex-col gap-4">
             {[
               { icon: "✉", label: "Email", val: "tyagiraj67@gmail.com", href: "mailto:tyagiraj67@gmail.com" },
@@ -342,6 +342,25 @@ export default function Home() {
             <a href="/resume.pdf" download className="bg-gradient-to-r from-[#6c63ff] to-[#00d4aa] text-white font-bold py-3 rounded-xl text-center hover:opacity-85 transition-opacity mt-2">
               ↓ Download Resume (PDF)
             </a>
+          </div>
+
+          {/* Certifications */}
+          <div className="card p-6">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#00d4aa] mb-4">Certifications</h3>
+            <div className="flex flex-col gap-3">
+              {[
+                "Databricks Certified Data Engineer Associate",
+                "Databricks Certified Generative AI Engineer",
+                "Claude Certified Architect - Foundations",
+                "Claude Certified Architect - Professional",
+                "Certified Revenue Cycle Representative - Healthcare Analytics",
+              ].map((cert) => (
+                <div key={cert} className="flex items-start gap-3">
+                  <span className="text-[#6c63ff] mt-0.5 flex-shrink-0">🏅</span>
+                  <span className="text-sm text-[#9fa8c7] leading-relaxed">{cert}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
